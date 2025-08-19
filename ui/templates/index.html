@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabaani - Discover Experiences</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-map-marked-alt"></i>
+                <h1>Tabaani</h1>
+            </div>
+            <div class="profile">
+                <i class="fas fa-user-circle"></i>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="cards-container" id="cardsContainer">
+                <!-- Cards will be dynamically loaded here -->
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn btn-skip" id="skipBtn">
+                    <i class="fas fa-times"></i>
+                </button>
+                <button class="btn btn-info" id="infoBtn">
+                    <i class="fas fa-info"></i>
+                </button>
+                <button class="btn btn-like" id="likeBtn">
+                    <i class="fas fa-heart"></i>
+                </button>
+            </div>
+
+            <!-- Loading indicator -->
+            <div class="loading" id="loading">
+                <i class="fas fa-spinner fa-spin"></i>
+                <p>Loading personalized experiences...</p>
+            </div>
+
+            <!-- Feedback message -->
+            <div class="feedback-message" id="feedbackMessage" style="display: none;">
+                <span id="feedbackText"></span>
+            </div>
+
+            <!-- No more cards message -->
+            <div class="no-more-cards" id="noMoreCards" style="display: none;">
+                <i class="fas fa-check-circle"></i>
+                <h2>You've seen all experiences!</h2>
+                <p>We're learning your preferences for better recommendations</p>
+                <button class="btn btn-primary" onclick="location.reload()">Get More Recommendations</button>
+            </div>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <div class="nav-item active">
+                <i class="fas fa-search"></i>
+                <span>Discover</span>
+            </div>
+            <div class="nav-item">
+                <i class="fas fa-heart"></i>
+                <span>Liked</span>
+            </div>
+            <div class="nav-item">
+                <i class="fas fa-map"></i>
+                <span>Map</span>
+            </div>
+        </nav>
+    </div>
+
+    <script src="../static/js/app.js"></script>
+</body>
+</html>
